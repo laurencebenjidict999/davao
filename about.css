@@ -1,0 +1,93 @@
+/* ===============================
+   GLOBAL TEXT STYLE
+================================= */
+body {
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* ===============================
+   ABOUT TEXT DESIGN
+================================= */
+.about {
+  max-width: 750px;
+  margin: 90px auto;
+  padding: 0 25px;
+}
+
+.about p {
+  font-size: 17px;
+  margin-bottom: 22px;
+  color: #d6d6d6;
+  letter-spacing: 0.2px;
+
+  /* smoother readability */
+  text-align: justify;
+}
+
+/* First paragraph highlight */
+.about p:first-child {
+  font-size: 18px;
+  color: #black;
+}
+
+/* Strong text emphasis */
+.about strong {
+  color: #black;
+  font-weight: 600;
+}
+
+/* ===============================
+   CREATOR PROFILE DESIGN
+================================= */
+.creator {
+  margin-top: 50px;
+  text-align: center;
+
+  /* soft card feel */
+  padding: 20px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(6px);
+}
+
+/* PROFILE IMAGE */
+.creator img {
+  width: 95px;
+  height: 95px;
+  border-radius: 50%;
+  object-fit: cover;
+
+  /* stylish border */
+  border: 3px solid rgba(255, 255, 255, 0.15);
+
+  /* soft glow effect */
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.08);
+
+  margin-bottom: 12px;
+  transition: transform 0.3s ease;
+}
+
+/* hover effect */
+.creator img:hover {
+  transform: scale(1.08);
+}
+
+/* creator text */
+.creator p {
+  font-size: 14px;
+  color: #bdbdbd;
+  letter-spacing: 0.5px;
+}
+
+/* ===============================
+   OPTIONAL LOGO TEXT STYLE
+================================= */
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  color: #fff;
+}
+
+.logo span {
+  color: #9a9a9a;
+}
